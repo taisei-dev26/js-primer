@@ -1,0 +1,16 @@
+{
+  "name": "js-primer",
+  "version": "1.0.0",
+  "description": "JavaScriptの基礎学習プロジェクト",
+  "private": true,
+  "keywords": [
+    "javascript",
+    "tutorial",
+    "primer"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

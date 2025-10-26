@@ -1,0 +1,17 @@
+{
+  "name": "async-processing",
+  "version": "1.0.0",
+  "description": "非同期処理の学習",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "keywords": [
+    "javascript",
+    "async"
+  ],
+  "author": "",
+  "license": "MIT"
+}
